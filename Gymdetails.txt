@@ -1,0 +1,5 @@
+Monday : 8am - 9am
+Tuesday : 9am - 10am
+Wednesday : 8am - 9am
+Friday : 9am - 10am
+Saturday : 8am - 11am
